@@ -376,6 +376,14 @@
       transition: background-color 150ms ease, color 150ms ease;
     }
     .cta:hover, .cta:focus { background: var(--gold); color: var(--bg-2); }
+    .cta-quiet { border-color: var(--rule); }
+    .venture[data-kind="automation"] .mark img { border-radius: 12px; }
+    .doors { display: flex; flex-direction: column; gap: 16px; width: 100%; max-width: 360px; margin: 0 0 28px; }
+    .door { border: 1px solid var(--rule); padding: 20px 16px; }
+    .door-label { font-size: 10px; letter-spacing: 3px; color: var(--gold); margin-bottom: 8px; }
+    .venture .door p { margin: 0 auto 16px; font-size: 13px; }
+    .door-links { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+    .door-links .cta { padding: 10px 14px; font-size: 10px; }
     .venture .domain {
       font-size: 10px;
       color: var(--cream-muted);
@@ -436,10 +444,28 @@
       <div class="domain">store.anointed.company</div>
     </section>
     <section class="venture" data-kind="automation">
-      <div class="mark"><img src="automation-mark.png" width="256" height="256" alt="Anointed Automation logo: a gold cross"></div>
+      <div class="mark"><img src="automation-mark.png" width="256" height="256" alt="Anointed Automation logo: a robot hand and a human hand reaching toward a gold drop of oil"></div>
       <div class="label">SOFTWARE</div>
       <h2>Automation</h2>
       <p>Custom integrations, automations, and development consulting for small businesses.</p>
+      <div class="doors">
+        <div class="door" role="group" aria-labelledby="door-business">
+          <div class="door-label" id="door-business">I RUN A BUSINESS</div>
+          <p>One business account for your team: Agent Office, the Merchant app for Shopify stores, and partner tools.</p>
+          <div class="door-links">
+            <a class="cta" href="https://www.anointedautomation.net/business/sign-up">CREATE A BUSINESS ACCOUNT</a>
+            <a class="cta cta-quiet" href="https://www.anointedautomation.net/business/sign-in">BUSINESS SIGN IN</a>
+          </div>
+        </div>
+        <div class="door" role="group" aria-labelledby="door-customer">
+          <div class="door-label" id="door-customer">I AM A CUSTOMER</div>
+          <p>Checking on something you ordered, or need a hand.</p>
+          <div class="door-links">
+            <a class="cta cta-quiet" href="https://www.anointedautomation.net/order-status">ORDER STATUS</a>
+            <a class="cta cta-quiet" href="https://www.anointedautomation.net/support">SUPPORT</a>
+          </div>
+        </div>
+      </div>
       <a class="cta" href="https://www.anointedautomation.net/">VISIT SITE &rarr;</a>
       <div class="domain">anointedautomation.net</div>
     </section>
