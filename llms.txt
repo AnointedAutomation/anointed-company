@@ -10,6 +10,8 @@ Machine-readable version: https://anointed.company/llms.json
 
 - [Anointed Online Store](https://store.anointed.company/): faith-rooted apparel and gifts, made to order
 - [Anointed Automation](https://www.anointedautomation.net/): custom integrations, automations and development consulting for small businesses
+  - Businesses: [create a business account](https://www.anointedautomation.net/business/sign-up) or [business sign in](https://www.anointedautomation.net/business/sign-in) (Agent Office, Merchant app for Shopify stores, partner tools)
+  - Customers: [order status](https://www.anointedautomation.net/order-status), [support](https://www.anointedautomation.net/support)
 
 ## Open source
 
