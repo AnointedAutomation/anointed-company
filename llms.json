@@ -26,7 +26,11 @@
       "name": "Anointed Automation",
       "category": "Software Consulting",
       "url": "https://www.anointedautomation.net/",
-      "description": "Custom integrations, automations and development consulting for small businesses, plus open-source SDKs and Sign in with Anointed Automation kits.",
+      "description": "Custom integrations, automations and development consulting for small businesses, plus open-source SDKs and Sign in with Anointed Automation kits. Businesses use a business account (Agent Office, the Merchant app for Shopify stores, partner tools); customers check order status and get support.",
+      "audiences": {
+        "business": {"sign_up": "https://www.anointedautomation.net/business/sign-up", "sign_in": "https://www.anointedautomation.net/business/sign-in"},
+        "customer": {"order_status": "https://www.anointedautomation.net/order-status", "support": "https://www.anointedautomation.net/support"}
+      },
       "tags": [
         "software",
         "consulting",
@@ -49,6 +53,26 @@
     {
       "title": "Anointed Automation - Visit Site",
       "url": "https://www.anointedautomation.net/",
+      "type": "external"
+    },
+    {
+      "title": "Anointed Automation - Create a business account",
+      "url": "https://www.anointedautomation.net/business/sign-up",
+      "type": "external"
+    },
+    {
+      "title": "Anointed Automation - Business sign in",
+      "url": "https://www.anointedautomation.net/business/sign-in",
+      "type": "external"
+    },
+    {
+      "title": "Anointed Automation - Order status (customers)",
+      "url": "https://www.anointedautomation.net/order-status",
+      "type": "external"
+    },
+    {
+      "title": "Anointed Automation - Support (customers)",
+      "url": "https://www.anointedautomation.net/support",
       "type": "external"
     },
     {
