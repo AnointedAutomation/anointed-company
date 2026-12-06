@@ -8,12 +8,14 @@ Machine-readable version: https://anointed.company/llms.json
 
 ## Ventures
 
-- [Anointed Online Store](https://anointedattireapparel.com): faith-rooted apparel and gifts, made to order. Also at https://store.anointed.company
-- [Anointed Automation](https://anointedautomation.net): custom integrations, automations and development consulting for small businesses
+- [Anointed Online Store](https://store.anointed.company/): faith-rooted apparel and gifts, made to order
+- [Anointed Automation](https://www.anointedautomation.net/): custom integrations, automations and development consulting for small businesses
+  - Businesses: [create a business account](https://www.anointedautomation.net/business/sign-up) or [business sign in](https://www.anointedautomation.net/business/sign-in) (Agent Office, Merchant app for Shopify stores, partner tools)
+  - Customers: [order status](https://www.anointedautomation.net/order-status), [support](https://www.anointedautomation.net/support)
 
 ## Open source
 
-- [GitHub repository](https://github.com/AnointedAutomation/AnointedAutomation): MIT-licensed libraries by Anointed Automation, LLC
+- [GitHub repository](https://github.com/AnointedAutomation/AnointedAutomation): MIT-licensed libraries by Anointed Automation Corporation
 - [Open source overview](https://www.anointedautomation.net/open-source)
 - [Sign in with Anointed Automation, developer guide](https://www.anointedautomation.net/developers/sign-in)
 - [Repository llms.txt](https://github.com/AnointedAutomation/AnointedAutomation/blob/master/llms.txt): full package list with install commands
