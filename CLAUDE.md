@@ -1,4 +1,6 @@
 # Anointed Company (anointed.company)
+**FreeBuff:** a Claude session that manages FreeBuff here must read and follow [FREEBUFF.md](FREEBUFF.md) first; it overrides anything else for that work.
+
 
 ## What this is
 Static one-page umbrella landing site for Anointed Online Store (formerly Anointed Attire & Apparel; "Anointed Attire" now means only the Amazon brand) and Anointed Automation. Plain HTML, no build
