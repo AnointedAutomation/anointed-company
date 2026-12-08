@@ -1,6 +1,4 @@
 # Anointed Company (anointed.company)
-**FreeBuff:** a Claude session that manages FreeBuff here must read and follow [FREEBUFF.md](FREEBUFF.md) first; it overrides anything else for that work.
-
 
 ## What this is
 Static one-page umbrella landing site for Anointed Online Store (formerly Anointed Attire & Apparel; "Anointed Attire" now means only the Amazon brand) and Anointed Automation. Plain HTML, no build
@@ -25,6 +23,7 @@ step, no package manifest, no tests. Custom domain pinned by `CNAME`.
 ## Read only when needed
 | Doing | Read |
 |---|---|
+| Managing FreeBuff work (binding for that workflow; FreeBuff PRs target `develop`) | `FREEBUFF.md` |
 | File header rule | `CONTRIBUTING.md` |
 | File list and editing flow | `README.md` |
 | AI-facing site description | `llms.txt`, `llms.json` |
