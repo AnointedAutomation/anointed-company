@@ -13,6 +13,14 @@ Machine-readable version: https://anointed.company/llms.json
   - Businesses: [create a business account](https://www.anointedautomation.net/business/sign-up) or [business sign in](https://www.anointedautomation.net/business/sign-in) (Agent Office, Merchant app for Shopify stores, partner tools)
   - Customers: [order status](https://www.anointedautomation.net/order-status), [support](https://www.anointedautomation.net/support)
 
+## Add sign in to your app
+
+Three steps: read the guide, install the kit for your stack, go live.
+
+- [Developer guide](https://www.anointedautomation.net/developers/sign-in): your start route, your callback route and the claims your app receives
+- [All kits](https://www.anointedautomation.net/open-source): .NET, Razor, Blazor, React, Next.js, Vue, Nuxt, Angular, SvelteKit, React Native, Python, PHP, Swift, Android
+- [Source on GitHub](https://github.com/AnointedAutomation/AnointedAutomation): MIT licensed
+
 ## Open source
 
 - [GitHub repository](https://github.com/AnointedAutomation/AnointedAutomation): MIT-licensed libraries by Anointed Automation Corporation

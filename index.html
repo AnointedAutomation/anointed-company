@@ -427,6 +427,92 @@
       .open-source { padding: 0 16px 48px; }
       .open-source .inner { padding: 32px 24px; }
     }
+    .sso {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 24px 64px;
+    }
+    .sso .inner {
+      border: 1px solid var(--rule);
+      background: var(--bg-2);
+      padding: 40px 32px;
+    }
+    .sso .label {
+      font-size: 10px;
+      letter-spacing: 3px;
+      color: var(--gold);
+      margin-bottom: 12px;
+      text-align: center;
+    }
+    .sso h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 26px;
+      font-weight: 400;
+      color: var(--cream);
+      margin: 0 0 14px;
+      text-align: center;
+    }
+    .sso .lede {
+      font-size: 14px;
+      color: var(--cream-dim);
+      line-height: 1.5;
+      margin: 0 auto 32px;
+      max-width: 560px;
+      text-align: center;
+    }
+    .sso .steps {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1px;
+      background: var(--rule-faint);
+      margin: 0 0 28px;
+      padding: 0;
+      list-style: none;
+    }
+    .sso .step {
+      background: var(--bg-2);
+      border: 1px solid var(--rule);
+      padding: 24px 20px;
+    }
+    .sso .step-num {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 22px;
+      color: var(--gold);
+      line-height: 1;
+      margin-bottom: 10px;
+    }
+    .sso .step h3 {
+      font-size: 12px;
+      letter-spacing: 1px;
+      color: var(--cream);
+      margin: 0 0 8px;
+    }
+    .sso .step p {
+      font-size: 13px;
+      color: var(--cream-dim);
+      line-height: 1.5;
+      margin: 0;
+    }
+    .sso .stacks {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: center;
+      margin: 0 0 28px;
+    }
+    .sso .chip {
+      border: 1px solid var(--rule);
+      color: var(--cream-dim);
+      font-size: 11px;
+      letter-spacing: 1px;
+      padding: 6px 12px;
+    }
+    .sso .links { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    @media (max-width: 700px) {
+      .sso { padding: 0 16px 48px; }
+      .sso .inner { padding: 32px 24px; }
+      .sso .steps { grid-template-columns: 1fr; }
+    }
   </style>
 </head>
 <body>
@@ -470,6 +556,51 @@
       <div class="domain">anointedautomation.net</div>
     </section>
   </main>
+  <section class="sso" id="sign-in">
+    <div class="inner">
+      <div class="label">SIGN IN WITH ANOINTED AUTOMATION</div>
+      <h2>Add sign-in to your app</h2>
+      <p class="lede">One sign-in for web, mobile and server apps. Follow the guide, install the kit for your stack, and connect your app in three steps.</p>
+      <ol class="steps">
+        <li class="step">
+          <div class="step-num">1</div>
+          <h3>READ THE GUIDE</h3>
+          <p>The developer guide on anointedautomation.net shows your start route, your callback route and the claims your app receives.</p>
+        </li>
+        <li class="step">
+          <div class="step-num">2</div>
+          <h3>INSTALL YOUR KIT</h3>
+          <p>Pick your stack. Each kit handles the authorization code with PKCE, the state and nonce check, and the signed ID token.</p>
+        </li>
+        <li class="step">
+          <div class="step-num">3</div>
+          <h3>GO LIVE</h3>
+          <p>Your server keeps the client secret. The browser gets a cookie, not a token. Sign-out also ends the session at the provider.</p>
+        </li>
+      </ol>
+      <div class="stacks">
+        <span class="chip">.NET</span>
+        <span class="chip">Razor</span>
+        <span class="chip">Blazor</span>
+        <span class="chip">React</span>
+        <span class="chip">Next.js</span>
+        <span class="chip">Vue</span>
+        <span class="chip">Nuxt</span>
+        <span class="chip">Angular</span>
+        <span class="chip">SvelteKit</span>
+        <span class="chip">React Native</span>
+        <span class="chip">Python</span>
+        <span class="chip">PHP</span>
+        <span class="chip">Swift</span>
+        <span class="chip">Android</span>
+      </div>
+      <div class="links">
+        <a class="cta" href="https://www.anointedautomation.net/developers/sign-in">DEVELOPER GUIDE &rarr;</a>
+        <a class="cta cta-quiet" href="https://www.anointedautomation.net/open-source">ALL KITS &rarr;</a>
+        <a class="cta cta-quiet" href="https://github.com/AnointedAutomation/AnointedAutomation">SOURCE ON GITHUB &rarr;</a>
+      </div>
+    </div>
+  </section>
   <section class="open-source" id="open-source">
     <div class="inner">
       <div class="label" style="font-size:10px;letter-spacing:3px;color:var(--gold);margin-bottom:12px">OPEN SOURCE</div>
