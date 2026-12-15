@@ -16,3 +16,4 @@ docs/audits/
 .env
 .env.*
 !.env.example
+/freebuff-sites-build/
