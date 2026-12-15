@@ -5,7 +5,8 @@
   "owner": {
     "name": "Alexander Fields",
     "website": "https://www.alexanderfields.me",
-    "contact": "https://www.alexanderfields.me/contact"
+    "contact": "https://www.alexanderfields.me/contact",
+    "copyright": "Copyright (c) Anointed Automation Corporation, 2026. All rights reserved."
   },
   "ventures": [
     {
@@ -92,7 +93,7 @@
     }
   ],
   "sitemap": "https://anointed.company/sitemap.xml",
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-15",
   "ai_usage_policy": "This site is a public landing page. Indexing, summarization, and citation are welcome. Please link back to https://anointed.company when referencing.",
   "sign_in": {
     "summary": "Add Sign in with Anointed Automation to an app in three steps: read the developer guide, install the kit for your stack, go live. The server keeps the client secret; the browser gets a cookie, not a token.",

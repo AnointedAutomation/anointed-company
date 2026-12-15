@@ -513,6 +513,42 @@
       .sso .inner { padding: 32px 24px; }
       .sso .steps { grid-template-columns: 1fr; }
     }
+    .site-footer {
+      border-top: 1px solid var(--rule-faint);
+      padding: 40px 24px 56px;
+      text-align: center;
+    }
+    .site-footer .footer-links {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin: 0 0 20px;
+    }
+    .site-footer .footer-links a {
+      font-size: 10px;
+      letter-spacing: 3px;
+      color: var(--gold);
+      text-decoration: none;
+    }
+    .site-footer .footer-links a:hover, .site-footer .footer-links a:focus { text-decoration: underline; }
+    .site-footer .footer-note {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 15px;
+      color: var(--cream);
+      margin: 0 0 12px;
+    }
+    .site-footer .footer-legal {
+      font-size: 12px;
+      color: var(--cream-dim);
+      line-height: 1.6;
+      margin: 0;
+    }
+    .site-footer .footer-legal a { color: var(--cream-dim); }
+    .site-footer .footer-legal a:hover, .site-footer .footer-legal a:focus { color: var(--gold); }
+    @media (max-width: 700px) {
+      .site-footer { padding: 32px 16px 40px; }
+    }
   </style>
 </head>
 <body>
@@ -613,5 +649,16 @@
       </div>
     </div>
   </section>
+  <footer class="site-footer">
+    <nav class="footer-links" aria-label="Footer">
+      <a href="https://store.anointed.company/">ONLINE STORE</a>
+      <a href="https://www.anointedautomation.net/">AUTOMATION</a>
+      <a href="https://www.anointedautomation.net/open-source">OPEN SOURCE</a>
+      <a href="https://www.anointedautomation.net/developers/sign-in">DEVELOPER SIGN-IN</a>
+      <a href="https://github.com/AnointedAutomation/AnointedAutomation">GITHUB</a>
+    </nav>
+    <p class="footer-note">Jesus is King &#10013;</p>
+    <p class="footer-legal">Copyright &copy; Anointed Automation Corporation, 2026. All rights reserved. Built by <a href="https://www.alexanderfields.me">Alexander Fields</a>.</p>
+  </footer>
 </body>
 </html>

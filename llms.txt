@@ -67,6 +67,13 @@ Three steps: read the guide, install the kit for your stack, go live.
 
 All kits are published: NuGet, npm, PyPI, Packagist, Maven Central (com.anointedautomation:anointedsso 0.1.1) and Swift Package Manager (git tag 0.1.1). The repository llms.json is authoritative for versions.
 
+## Footer and steward
+
+The home page footer links the Online Store, Anointed Automation, the open-source page, the developer sign-in guide and the GitHub repository.
+
+- Copyright © Anointed Automation Corporation, 2026. All rights reserved.
+- [Alexander Fields](https://www.alexanderfields.me): founder and steward
+
 ## Policy
 
 Indexing, summarization and citation are welcome. Please link back to https://anointed.company when referencing.
