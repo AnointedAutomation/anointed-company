@@ -1,10 +1,10 @@
+# Copyright © Anointed Automation Corporation., 2026. All Rights Reserved. Stewarded by Alexander Fields https://www.alexanderfields.me Jesus is King ✝️
 """Advisory quality checks. The source snapshot contains tracked files only."""
 import json
 import os
 from collections import Counter
 from pathlib import Path
 import subprocess
-import sys
 
 import lizard
 
@@ -30,10 +30,10 @@ def warn(path, line, metric, message):
 def diagnostics(lines):
     for row in lines.splitlines():
         path, line, rule, message = row.split('\t', 3)
-        metric = {'CA1502': 'Cyclomatic', 'complexity': 'Cyclomatic',
-                  'S3776': 'Cognitive', 'sonar/cognitive-complexity': 'Cognitive',
-                  'Parameters': 'Parameters', 'max-params': 'Parameters', 'Scan': 'Scan'}[rule]
-        warn(path, line, metric, f'{rule} — {message}')
+        metric = {'complexity': 'Cyclomatic',
+                  'sonar/cognitive-complexity': 'Cognitive',
+                  'max-params': 'Parameters', 'Scan': 'Scan'}[rule]
+        warn(path, line, metric, f'{rule} - {message}')
 
 
 def files(extensions):
@@ -45,12 +45,6 @@ if web:
     (tools / 'web.json').write_text(json.dumps(web))
     diagnostics(subprocess.check_output(['node', tools / 'web.mjs'], text=True))
 
-cs = files('.cs')
-if cs:
-    (tools / 'cs.list').write_text('\n'.join(cs))
-    subprocess.run(['dotnet', 'run', '--project', 'audit.csproj', '--', root], cwd=tools, check=True)
-    diagnostics((tools / 'cs.tsv').read_text())
-
 other = files('.cpp .cc .cxx .c .h .hpp .py .swift .kt .php .java')
 for source in lizard.analyze_files(other, exts=lizard.get_extensions(['cognitive'])):
     for fn in source.function_list:
@@ -58,7 +52,7 @@ for source in lizard.analyze_files(other, exts=lizard.get_extensions(['cognitive
                                      ('Cognitive', fn.cognitive_complexity, 15),
                                      ('Parameters', fn.parameter_count, 4)]:
             if value > limit:
-                warn(source.filename, fn.start_line, metric, f'{fn.name} — {value} (limit {limit})')
+                warn(source.filename, fn.start_line, metric, f'{fn.name} - {value} (limit {limit})')
 
 subprocess.run([tools / 'node_modules/.bin/jscpd', '.', '--min-lines', '5', '--min-tokens', '50',
                 '--reporters', 'json', '--silent', '--output', tools / 'pairs'], check=True)
@@ -74,10 +68,10 @@ for metric, threshold in [('Cyclomatic', '> 10'), ('Cognitive', '> 15'),
                           ('Parameters', '> 4'), ('Duplication', '5 lines and 50 tokens')]:
     summary.append(f'| {metric} | {threshold} | {counts[metric]} |')
 summary.extend(['', 'Full list in the quality-report artifact. GitHub limits inline annotations.',
-                'Includes tests. C# uses source analysis without project builds or generators.',
+                'Includes tests and inline HTML scripts.',
                 'ESLint and SonarJS cover web code. Lizard covers other supported languages.'])
 if counts['Scan']:
-    summary.append(f"**Incomplete scan** — {counts['Scan']} parser warnings. See the report.")
-with open(os.environ.get('GITHUB_STEP_SUMMARY', os.devnull), 'a') as stream:
+    summary.append(f"**Incomplete scan** - {counts['Scan']} parser warnings. See the report.")
+with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as stream:
     print('\n'.join(summary), file=stream)
 print('\n'.join(summary))

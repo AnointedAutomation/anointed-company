@@ -1,5 +1,4 @@
-# Copyright 2026 Anointed Automation Corporation. All Rights Reserved.
-# Coded by Alexander Fields https://www.alexanderfields.me
+# Copyright © Anointed Automation Corporation., 2026. All Rights Reserved. Stewarded by Alexander Fields https://www.alexanderfields.me Jesus is King ✝️
 name: Code quality warnings
 
 on:
@@ -41,6 +40,9 @@ jobs:
             eslint@9.39.5 eslint-plugin-sonarjs@4.2.3 @typescript-eslint/parser@8.76.0 \
             typescript@6.0.3 parse5@8.1.1 jscpd@5.4.3
           python -m pip install lizard==1.26.1
+          mkdir "$RUNNER_TEMP/probe"
+          cd "$RUNNER_TEMP/probe"
+          python "$GITHUB_WORKSPACE/.github/quality/smoke.py" "$tools"
           cd "$source_dir"
           python "$tools/report.py"
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
